@@ -1392,7 +1392,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_main_java_com_genova_musicplayer_data_mediastoretrackrepository",
-      "community": 184,
+      "community": 72,
       "norm_label": "mediastoretrackrepository.kt"
     },
     {
@@ -1402,7 +1402,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "app_src_main_java_com_genova_musicplayer_data_mediastoretrackrepository_mediastoretrackrepository",
-      "community": 184,
+      "community": 72,
       "norm_label": "mediastoretrackrepository"
     },
     {
@@ -1412,7 +1412,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "app_src_main_java_com_genova_musicplayer_data_mediastoretrackrepository_mediastoretrackrepository_querytracks",
-      "community": 184,
+      "community": 115,
       "norm_label": ".querytracks()"
     },
     {
@@ -1422,7 +1422,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "app_src_main_java_com_genova_musicplayer_data_mediastoretrackrepository_kt_list",
-      "community": 184,
+      "community": 115,
       "norm_label": "list"
     },
     {
@@ -4372,7 +4372,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_main_java_com_genova_musicplayer_ui_playlistdetailactivity",
-      "community": 61,
+      "community": 108,
       "norm_label": "playlistdetailactivity.kt"
     },
     {
@@ -4382,7 +4382,7 @@
       "source_location": "L38",
       "_origin": "ast",
       "id": "app_src_main_java_com_genova_musicplayer_ui_playlistdetailactivity_playlistdetailactivity",
-      "community": 61,
+      "community": 108,
       "norm_label": "playlistdetailactivity"
     },
     {
@@ -4392,7 +4392,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "app_src_main_java_com_genova_musicplayer_ui_playlistdetailactivity_kt_activity",
-      "community": 61,
+      "community": 108,
       "norm_label": "activity"
     },
     {
@@ -4402,7 +4402,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "app_src_main_java_com_genova_musicplayer_ui_playlistdetailactivity_kt_textview",
-      "community": 61,
+      "community": 108,
       "norm_label": "textview"
     },
     {
@@ -4412,7 +4412,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "app_src_main_java_com_genova_musicplayer_ui_playlistdetailactivity_kt_imageview",
-      "community": 61,
+      "community": 108,
       "norm_label": "imageview"
     },
     {
@@ -4422,7 +4422,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "app_src_main_java_com_genova_musicplayer_ui_playlistdetailactivity_kt_button",
-      "community": 61,
+      "community": 108,
       "norm_label": "button"
     },
     {
@@ -4432,7 +4432,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "app_src_main_java_com_genova_musicplayer_ui_playlistdetailactivity_kt_edittext",
-      "community": 61,
+      "community": 108,
       "norm_label": "edittext"
     },
     {
@@ -4442,7 +4442,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "app_src_main_java_com_genova_musicplayer_ui_playlistdetailactivity_kt_listview",
-      "community": 61,
+      "community": 108,
       "norm_label": "listview"
     },
     {
@@ -4452,7 +4452,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "app_src_main_java_com_genova_musicplayer_ui_playlistdetailactivity_kt_string",
-      "community": 61,
+      "community": 108,
       "norm_label": "string"
     },
     {
@@ -4462,7 +4462,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "app_src_main_java_com_genova_musicplayer_ui_playlistdetailactivity_kt_list",
-      "community": 61,
+      "community": 108,
       "norm_label": "list"
     },
     {
@@ -4472,7 +4472,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "app_src_main_java_com_genova_musicplayer_ui_playlistdetailactivity_kt_boolean",
-      "community": 61,
+      "community": 108,
       "norm_label": "boolean"
     },
     {
@@ -4482,7 +4482,7 @@
       "source_location": "L80",
       "_origin": "ast",
       "id": "app_src_main_java_com_genova_musicplayer_ui_playlistdetailactivity_playlistdetailactivity_oncreate",
-      "community": 61,
+      "community": 108,
       "norm_label": ".oncreate()"
     },
     {
@@ -4492,7 +4492,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "app_src_main_java_com_genova_musicplayer_ui_playlistdetailactivity_kt_bundle",
-      "community": 61,
+      "community": 108,
       "norm_label": "bundle"
     },
     {
@@ -4502,7 +4502,7 @@
       "source_location": "L153",
       "_origin": "ast",
       "id": "app_src_main_java_com_genova_musicplayer_ui_playlistdetailactivity_playlistdetailactivity_onresume",
-      "community": 61,
+      "community": 108,
       "norm_label": ".onresume()"
     },
     {
@@ -4512,7 +4512,7 @@
       "source_location": "L160",
       "_origin": "ast",
       "id": "app_src_main_java_com_genova_musicplayer_ui_playlistdetailactivity_playlistdetailactivity_onpause",
-      "community": 61,
+      "community": 108,
       "norm_label": ".onpause()"
     },
     {
@@ -4522,7 +4522,7 @@
       "source_location": "L166",
       "_origin": "ast",
       "id": "app_src_main_java_com_genova_musicplayer_ui_playlistdetailactivity_playlistdetailactivity_ondestroy",
-      "community": 61,
+      "community": 108,
       "norm_label": ".ondestroy()"
     },
     {
@@ -4532,7 +4532,7 @@
       "source_location": "L171",
       "_origin": "ast",
       "id": "app_src_main_java_com_genova_musicplayer_ui_playlistdetailactivity_playlistdetailactivity_issmartmode",
-      "community": 61,
+      "community": 108,
       "norm_label": ".issmartmode()"
     },
     {
@@ -4542,7 +4542,7 @@
       "source_location": "L173",
       "_origin": "ast",
       "id": "app_src_main_java_com_genova_musicplayer_ui_playlistdetailactivity_playlistdetailactivity_renderstate",
-      "community": 61,
+      "community": 108,
       "norm_label": ".renderstate()"
     },
     {
@@ -4552,7 +4552,7 @@
       "source_location": "L208",
       "_origin": "ast",
       "id": "app_src_main_java_com_genova_musicplayer_ui_playlistdetailactivity_playlistdetailactivity_loadsmarttracks",
-      "community": 61,
+      "community": 108,
       "norm_label": ".loadsmarttracks()"
     },
     {
@@ -4562,7 +4562,7 @@
       "source_location": "L228",
       "_origin": "ast",
       "id": "app_src_main_java_com_genova_musicplayer_ui_playlistdetailactivity_playlistdetailactivity_resolveplaylisttracks",
-      "community": 61,
+      "community": 108,
       "norm_label": ".resolveplaylisttracks()"
     },
     {
@@ -4572,7 +4572,7 @@
       "source_location": "L249",
       "_origin": "ast",
       "id": "app_src_main_java_com_genova_musicplayer_ui_playlistdetailactivity_playlistdetailactivity_updateheadersummary",
-      "community": 61,
+      "community": 108,
       "norm_label": ".updateheadersummary()"
     },
     {
@@ -4582,7 +4582,7 @@
       "source_location": "L268",
       "_origin": "ast",
       "id": "app_src_main_java_com_genova_musicplayer_ui_playlistdetailactivity_playlistdetailactivity_applyfilterandbind",
-      "community": 61,
+      "community": 108,
       "norm_label": ".applyfilterandbind()"
     },
     {
@@ -4592,7 +4592,7 @@
       "source_location": "L287",
       "_origin": "ast",
       "id": "app_src_main_java_com_genova_musicplayer_ui_playlistdetailactivity_playlistdetailactivity_togglemanualordermode",
-      "community": 61,
+      "community": 108,
       "norm_label": ".togglemanualordermode()"
     },
     {
@@ -4602,7 +4602,7 @@
       "source_location": "L304",
       "_origin": "ast",
       "id": "app_src_main_java_com_genova_musicplayer_ui_playlistdetailactivity_playlistdetailactivity_showaddtracksbatchdialog",
-      "community": 61,
+      "community": 108,
       "norm_label": ".showaddtracksbatchdialog()"
     },
     {
@@ -4612,7 +4612,7 @@
       "source_location": "L332",
       "_origin": "ast",
       "id": "app_src_main_java_com_genova_musicplayer_ui_playlistdetailactivity_playlistdetailactivity_addplaylisttoqueue",
-      "community": 61,
+      "community": 108,
       "norm_label": ".addplaylisttoqueue()"
     },
     {
@@ -4622,7 +4622,7 @@
       "source_location": "L353",
       "_origin": "ast",
       "id": "app_src_main_java_com_genova_musicplayer_ui_playlistdetailactivity_playlistdetailactivity_showtrackcontextmenu",
-      "community": 61,
+      "community": 108,
       "norm_label": ".showtrackcontextmenu()"
     },
     {
@@ -4632,7 +4632,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "app_src_main_java_com_genova_musicplayer_ui_playlistdetailactivity_kt_view",
-      "community": 61,
+      "community": 108,
       "norm_label": "view"
     },
     {
@@ -4642,7 +4642,7 @@
       "source_location": "L411",
       "_origin": "ast",
       "id": "app_src_main_java_com_genova_musicplayer_ui_playlistdetailactivity_playlistdetailactivity_showplaylistoptions",
-      "community": 61,
+      "community": 108,
       "norm_label": ".showplaylistoptions()"
     },
     {
@@ -4652,7 +4652,7 @@
       "source_location": "L461",
       "_origin": "ast",
       "id": "app_src_main_java_com_genova_musicplayer_ui_playlistdetailactivity_playlistdetailactivity_shareplaylistsummary",
-      "community": 61,
+      "community": 108,
       "norm_label": ".shareplaylistsummary()"
     },
     {
@@ -4662,7 +4662,7 @@
       "source_location": "L476",
       "_origin": "ast",
       "id": "app_src_main_java_com_genova_musicplayer_ui_playlistdetailactivity_playlistdetailactivity_showtrackdetailsdialog",
-      "community": 61,
+      "community": 108,
       "norm_label": ".showtrackdetailsdialog()"
     },
     {
@@ -4672,7 +4672,7 @@
       "source_location": "L497",
       "_origin": "ast",
       "id": "app_src_main_java_com_genova_musicplayer_ui_playlistdetailactivity_playlistdetailactivity_startplayback",
-      "community": 61,
+      "community": 108,
       "norm_label": ".startplayback()"
     },
     {
@@ -4682,7 +4682,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "app_src_main_java_com_genova_musicplayer_ui_playlistdetailactivity_kt_int",
-      "community": 61,
+      "community": 108,
       "norm_label": "int"
     },
     {
@@ -4692,7 +4692,7 @@
       "source_location": "L510",
       "_origin": "ast",
       "id": "app_src_main_java_com_genova_musicplayer_ui_playlistdetailactivity_playlistdetailactivity_formattotalduration",
-      "community": 61,
+      "community": 108,
       "norm_label": ".formattotalduration()"
     },
     {
@@ -4702,7 +4702,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "app_src_main_java_com_genova_musicplayer_ui_playlistdetailactivity_kt_long",
-      "community": 61,
+      "community": 108,
       "norm_label": "long"
     },
     {
@@ -15112,166 +15112,6 @@
       "norm_label": "post-execution checks"
     },
     {
-      "label": "SKILL.md",
-      "file_type": "document",
-      "source_file": ".gemini/skills/clean-code/SKILL.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "gemini_skills_clean_code_skill",
-      "community": 111,
-      "norm_label": "skill.md"
-    },
-    {
-      "label": "Clean Code Skill",
-      "file_type": "document",
-      "source_file": ".gemini/skills/clean-code/SKILL.md",
-      "source_location": "L9",
-      "_origin": "ast",
-      "id": "gemini_skills_clean_code_skill_clean_code_skill",
-      "community": 111,
-      "norm_label": "clean code skill"
-    },
-    {
-      "label": "\ud83e\udde0 Core Philosophy",
-      "file_type": "document",
-      "source_file": ".gemini/skills/clean-code/SKILL.md",
-      "source_location": "L13",
-      "_origin": "ast",
-      "id": "gemini_skills_clean_code_skill_core_philosophy",
-      "community": 111,
-      "norm_label": "\ud83e\udde0 core philosophy"
-    },
-    {
-      "label": "When to Use",
-      "file_type": "document",
-      "source_file": ".gemini/skills/clean-code/SKILL.md",
-      "source_location": "L16",
-      "_origin": "ast",
-      "id": "gemini_skills_clean_code_skill_when_to_use",
-      "community": 111,
-      "norm_label": "when to use"
-    },
-    {
-      "label": "1. Meaningful Names",
-      "file_type": "document",
-      "source_file": ".gemini/skills/clean-code/SKILL.md",
-      "source_location": "L25",
-      "_origin": "ast",
-      "id": "gemini_skills_clean_code_skill_1_meaningful_names",
-      "community": 111,
-      "norm_label": "1. meaningful names"
-    },
-    {
-      "label": "2. Functions",
-      "file_type": "document",
-      "source_file": ".gemini/skills/clean-code/SKILL.md",
-      "source_location": "L33",
-      "_origin": "ast",
-      "id": "gemini_skills_clean_code_skill_2_functions",
-      "community": 111,
-      "norm_label": "2. functions"
-    },
-    {
-      "label": "3. Comments",
-      "file_type": "document",
-      "source_file": ".gemini/skills/clean-code/SKILL.md",
-      "source_location": "L41",
-      "_origin": "ast",
-      "id": "gemini_skills_clean_code_skill_3_comments",
-      "community": 111,
-      "norm_label": "3. comments"
-    },
-    {
-      "label": "4. Formatting",
-      "file_type": "document",
-      "source_file": ".gemini/skills/clean-code/SKILL.md",
-      "source_location": "L55",
-      "_origin": "ast",
-      "id": "gemini_skills_clean_code_skill_4_formatting",
-      "community": 111,
-      "norm_label": "4. formatting"
-    },
-    {
-      "label": "5. Objects and Data Structures",
-      "file_type": "document",
-      "source_file": ".gemini/skills/clean-code/SKILL.md",
-      "source_location": "L61",
-      "_origin": "ast",
-      "id": "gemini_skills_clean_code_skill_5_objects_and_data_structures",
-      "community": 111,
-      "norm_label": "5. objects and data structures"
-    },
-    {
-      "label": "6. Error Handling",
-      "file_type": "document",
-      "source_file": ".gemini/skills/clean-code/SKILL.md",
-      "source_location": "L66",
-      "_origin": "ast",
-      "id": "gemini_skills_clean_code_skill_6_error_handling",
-      "community": 111,
-      "norm_label": "6. error handling"
-    },
-    {
-      "label": "7. Unit Tests",
-      "file_type": "document",
-      "source_file": ".gemini/skills/clean-code/SKILL.md",
-      "source_location": "L72",
-      "_origin": "ast",
-      "id": "gemini_skills_clean_code_skill_7_unit_tests",
-      "community": 111,
-      "norm_label": "7. unit tests"
-    },
-    {
-      "label": "8. Classes",
-      "file_type": "document",
-      "source_file": ".gemini/skills/clean-code/SKILL.md",
-      "source_location": "L79",
-      "_origin": "ast",
-      "id": "gemini_skills_clean_code_skill_8_classes",
-      "community": 111,
-      "norm_label": "8. classes"
-    },
-    {
-      "label": "9. Smells and Heuristics",
-      "file_type": "document",
-      "source_file": ".gemini/skills/clean-code/SKILL.md",
-      "source_location": "L83",
-      "_origin": "ast",
-      "id": "gemini_skills_clean_code_skill_9_smells_and_heuristics",
-      "community": 111,
-      "norm_label": "9. smells and heuristics"
-    },
-    {
-      "label": "\ud83d\udee0\ufe0f Implementation Checklist",
-      "file_type": "document",
-      "source_file": ".gemini/skills/clean-code/SKILL.md",
-      "source_location": "L90",
-      "_origin": "ast",
-      "id": "gemini_skills_clean_code_skill_implementation_checklist",
-      "community": 111,
-      "norm_label": "\ud83d\udee0\ufe0f implementation checklist"
-    },
-    {
-      "label": "Example",
-      "file_type": "document",
-      "source_file": ".gemini/skills/clean-code/SKILL.md",
-      "source_location": "L98",
-      "_origin": "ast",
-      "id": "gemini_skills_clean_code_skill_example",
-      "community": 111,
-      "norm_label": "example"
-    },
-    {
-      "label": "Limitations",
-      "file_type": "document",
-      "source_file": ".gemini/skills/clean-code/SKILL.md",
-      "source_location": "L104",
-      "_origin": "ast",
-      "id": "gemini_skills_clean_code_skill_limitations",
-      "community": 111,
-      "norm_label": "limitations"
-    },
-    {
       "label": "AGENTS.md",
       "file_type": "document",
       "source_file": ".gemini/skills/docker/AGENTS.md",
@@ -19842,9 +19682,9 @@
       "norm_label": "notes"
     },
     {
-      "label": "AGENTS.md",
+      "label": "Agents.md",
       "file_type": "document",
-      "source_file": "AGENTS.md",
+      "source_file": "Agents.md",
       "source_location": "L1",
       "_origin": "ast",
       "id": "agents",
@@ -19854,7 +19694,7 @@
     {
       "label": "GenovaMusicPlayer \u2014 Instru\u00e7\u00f5es para Agentes de IA",
       "file_type": "document",
-      "source_file": "AGENTS.md",
+      "source_file": "Agents.md",
       "source_location": "L1",
       "_origin": "ast",
       "id": "agents_genovamusicplayer_instru\u00e7\u00f5es_para_agentes_de_ia",
@@ -19864,7 +19704,7 @@
     {
       "label": "Prop\u00f3sito",
       "file_type": "document",
-      "source_file": "AGENTS.md",
+      "source_file": "Agents.md",
       "source_location": "L6",
       "_origin": "ast",
       "id": "agents_prop\u00f3sito",
@@ -19874,7 +19714,7 @@
     {
       "label": "Stack",
       "file_type": "document",
-      "source_file": "AGENTS.md",
+      "source_file": "Agents.md",
       "source_location": "L9",
       "_origin": "ast",
       "id": "agents_stack",
@@ -19884,7 +19724,7 @@
     {
       "label": "Comandos",
       "file_type": "document",
-      "source_file": "AGENTS.md",
+      "source_file": "Agents.md",
       "source_location": "L13",
       "_origin": "ast",
       "id": "agents_comandos",
@@ -19894,7 +19734,7 @@
     {
       "label": "Regras de opera\u00e7\u00e3o",
       "file_type": "document",
-      "source_file": "AGENTS.md",
+      "source_file": "Agents.md",
       "source_location": "L21",
       "_origin": "ast",
       "id": "agents_regras_de_opera\u00e7\u00e3o",
@@ -19904,7 +19744,7 @@
     {
       "label": "Fluxo de especifica\u00e7\u00e3o",
       "file_type": "document",
-      "source_file": "AGENTS.md",
+      "source_file": "Agents.md",
       "source_location": "L30",
       "_origin": "ast",
       "id": "agents_fluxo_de_especifica\u00e7\u00e3o",
@@ -19914,7 +19754,7 @@
     {
       "label": "Conven\u00e7\u00f5es",
       "file_type": "document",
-      "source_file": "AGENTS.md",
+      "source_file": "Agents.md",
       "source_location": "L34",
       "_origin": "ast",
       "id": "agents_conven\u00e7\u00f5es",
@@ -19924,7 +19764,7 @@
     {
       "label": "Restri\u00e7\u00f5es",
       "file_type": "document",
-      "source_file": "AGENTS.md",
+      "source_file": "Agents.md",
       "source_location": "L39",
       "_origin": "ast",
       "id": "agents_restri\u00e7\u00f5es",
@@ -44139,156 +43979,6 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": ".gemini/skills/clean-code/SKILL.md",
-      "source_location": "L9",
-      "weight": 1.0,
-      "source": "gemini_skills_clean_code_skill",
-      "target": "gemini_skills_clean_code_skill_clean_code_skill",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": ".gemini/skills/clean-code/SKILL.md",
-      "source_location": "L25",
-      "weight": 1.0,
-      "source": "gemini_skills_clean_code_skill_clean_code_skill",
-      "target": "gemini_skills_clean_code_skill_1_meaningful_names",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": ".gemini/skills/clean-code/SKILL.md",
-      "source_location": "L33",
-      "weight": 1.0,
-      "source": "gemini_skills_clean_code_skill_clean_code_skill",
-      "target": "gemini_skills_clean_code_skill_2_functions",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": ".gemini/skills/clean-code/SKILL.md",
-      "source_location": "L41",
-      "weight": 1.0,
-      "source": "gemini_skills_clean_code_skill_clean_code_skill",
-      "target": "gemini_skills_clean_code_skill_3_comments",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": ".gemini/skills/clean-code/SKILL.md",
-      "source_location": "L55",
-      "weight": 1.0,
-      "source": "gemini_skills_clean_code_skill_clean_code_skill",
-      "target": "gemini_skills_clean_code_skill_4_formatting",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": ".gemini/skills/clean-code/SKILL.md",
-      "source_location": "L61",
-      "weight": 1.0,
-      "source": "gemini_skills_clean_code_skill_clean_code_skill",
-      "target": "gemini_skills_clean_code_skill_5_objects_and_data_structures",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": ".gemini/skills/clean-code/SKILL.md",
-      "source_location": "L66",
-      "weight": 1.0,
-      "source": "gemini_skills_clean_code_skill_clean_code_skill",
-      "target": "gemini_skills_clean_code_skill_6_error_handling",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": ".gemini/skills/clean-code/SKILL.md",
-      "source_location": "L72",
-      "weight": 1.0,
-      "source": "gemini_skills_clean_code_skill_clean_code_skill",
-      "target": "gemini_skills_clean_code_skill_7_unit_tests",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": ".gemini/skills/clean-code/SKILL.md",
-      "source_location": "L79",
-      "weight": 1.0,
-      "source": "gemini_skills_clean_code_skill_clean_code_skill",
-      "target": "gemini_skills_clean_code_skill_8_classes",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": ".gemini/skills/clean-code/SKILL.md",
-      "source_location": "L83",
-      "weight": 1.0,
-      "source": "gemini_skills_clean_code_skill_clean_code_skill",
-      "target": "gemini_skills_clean_code_skill_9_smells_and_heuristics",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": ".gemini/skills/clean-code/SKILL.md",
-      "source_location": "L13",
-      "weight": 1.0,
-      "source": "gemini_skills_clean_code_skill_clean_code_skill",
-      "target": "gemini_skills_clean_code_skill_core_philosophy",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": ".gemini/skills/clean-code/SKILL.md",
-      "source_location": "L98",
-      "weight": 1.0,
-      "source": "gemini_skills_clean_code_skill_clean_code_skill",
-      "target": "gemini_skills_clean_code_skill_example",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": ".gemini/skills/clean-code/SKILL.md",
-      "source_location": "L90",
-      "weight": 1.0,
-      "source": "gemini_skills_clean_code_skill_clean_code_skill",
-      "target": "gemini_skills_clean_code_skill_implementation_checklist",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": ".gemini/skills/clean-code/SKILL.md",
-      "source_location": "L104",
-      "weight": 1.0,
-      "source": "gemini_skills_clean_code_skill_clean_code_skill",
-      "target": "gemini_skills_clean_code_skill_limitations",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": ".gemini/skills/clean-code/SKILL.md",
-      "source_location": "L16",
-      "weight": 1.0,
-      "source": "gemini_skills_clean_code_skill_clean_code_skill",
-      "target": "gemini_skills_clean_code_skill_when_to_use",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
       "source_file": ".gemini/skills/docker/AGENTS.md",
       "source_location": "L1",
       "weight": 1.0,
@@ -48479,7 +48169,7 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "AGENTS.md",
+      "source_file": "Agents.md",
       "source_location": "L1",
       "weight": 1.0,
       "source": "agents",
@@ -48489,7 +48179,7 @@
     {
       "relation": "references",
       "confidence": "EXTRACTED",
-      "source_file": "AGENTS.md",
+      "source_file": "Agents.md",
       "source_location": "L3",
       "weight": 1.0,
       "source": "agents",
@@ -48499,7 +48189,7 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "AGENTS.md",
+      "source_file": "Agents.md",
       "source_location": "L13",
       "weight": 1.0,
       "source": "agents_genovamusicplayer_instru\u00e7\u00f5es_para_agentes_de_ia",
@@ -48509,7 +48199,7 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "AGENTS.md",
+      "source_file": "Agents.md",
       "source_location": "L34",
       "weight": 1.0,
       "source": "agents_genovamusicplayer_instru\u00e7\u00f5es_para_agentes_de_ia",
@@ -48519,7 +48209,7 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "AGENTS.md",
+      "source_file": "Agents.md",
       "source_location": "L30",
       "weight": 1.0,
       "source": "agents_genovamusicplayer_instru\u00e7\u00f5es_para_agentes_de_ia",
@@ -48529,7 +48219,7 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "AGENTS.md",
+      "source_file": "Agents.md",
       "source_location": "L6",
       "weight": 1.0,
       "source": "agents_genovamusicplayer_instru\u00e7\u00f5es_para_agentes_de_ia",
@@ -48539,7 +48229,7 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "AGENTS.md",
+      "source_file": "Agents.md",
       "source_location": "L21",
       "weight": 1.0,
       "source": "agents_genovamusicplayer_instru\u00e7\u00f5es_para_agentes_de_ia",
@@ -48549,7 +48239,7 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "AGENTS.md",
+      "source_file": "Agents.md",
       "source_location": "L39",
       "weight": 1.0,
       "source": "agents_genovamusicplayer_instru\u00e7\u00f5es_para_agentes_de_ia",
@@ -48559,7 +48249,7 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "AGENTS.md",
+      "source_file": "Agents.md",
       "source_location": "L9",
       "weight": 1.0,
       "source": "agents_genovamusicplayer_instru\u00e7\u00f5es_para_agentes_de_ia",
@@ -51038,5 +50728,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "7e917842fa7419a09d1af79b0eef4cd958779f2e"
+  "built_at_commit": "c5df57f51687496cb6c46aabe2c5013ab941683f"
 }

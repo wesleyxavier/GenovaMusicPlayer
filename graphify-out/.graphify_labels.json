@@ -110,7 +110,6 @@
   "108": "PlaylistsViewModel",
   "109": "LibraryViewModel",
   "110": "Clean Code Skill",
-  "111": "Clean Code Skill",
   "112": "Playlist",
   "113": "FolderListAdapter",
   "114": "Track",
@@ -182,7 +181,6 @@
   "181": "UI & Architecture Contracts: MVP Parte 3",
   "182": "deriveHiFi",
   "183": ".render",
-  "184": "MediaStoreTrackRepository",
   "185": "Quickstart & Validation Guide: MVP Parte 3",
   "186": ".appendTracks"
 }

@@ -1,16 +1,16 @@
-# Graph Report - 004-part3-queue-miniplayer-playlists  (2026-11-23)
+# Graph Report - GenovaMusicPlayer  (2026-12-03)
 
 ## Corpus Check
-- 255 files · ~284,191 words
+- 254 files · ~283,414 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 2242 nodes · 2749 edges · 186 communities (162 shown, 24 thin omitted)
+- 2226 nodes · 2734 edges · 184 communities (161 shown, 23 thin omitted)
 - Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 26 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `7e917842`
+- Built from commit: `c5df57f5`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -119,7 +119,6 @@
 - PlaylistsViewModel
 - LibraryViewModel
 - Clean Code Skill
-- Clean Code Skill
 - Playlist
 - FolderListAdapter
 - Track
@@ -191,7 +190,6 @@
 - UI & Architecture Contracts: MVP Parte 3
 - deriveHiFi
 - .render
-- MediaStoreTrackRepository
 - Quickstart & Validation Guide: MVP Parte 3
 - .appendTracks
 
@@ -222,7 +220,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (186 total, 24 thin omitted)
+## Communities (184 total, 23 thin omitted)
 
 ### Community 0 - "Tasks: [FEATURE NAME]"
 Cohesion: 0.07
@@ -441,8 +439,8 @@ Cohesion: 0.16
 Nodes (8): FoldersActivity, Activity, Boolean, Bundle, Int, Intent, ListView, TextView
 
 ### Community 61 - "TrackListAdapter"
-Cohesion: 0.07
-Nodes (22): ImageButton, ImageView, Long, ProgressBar, String, TextView, View, MiniPlayerController (+14 more)
+Cohesion: 0.17
+Nodes (8): ImageButton, ImageView, Long, ProgressBar, String, TextView, View, MiniPlayerController
 
 ### Community 62 - ".addFolder"
 Cohesion: 0.36
@@ -477,8 +475,8 @@ Cohesion: 0.15
 Nodes (11): BaseAdapter, Boolean, ImageView, Int, List, Long, Map, String (+3 more)
 
 ### Community 72 - "PlaylistsViewModel"
-Cohesion: 0.10
-Nodes (15): Activity, Boolean, Bundle, Button, EditText, ImageButton, List, ListView (+7 more)
+Cohesion: 0.09
+Nodes (16): MediaStoreTrackRepository, Activity, Boolean, Bundle, Button, EditText, ImageButton, List (+8 more)
 
 ### Community 73 - "Tasks: MVP Parte 2 — Playlists e Refinamentos"
 Cohesion: 0.13
@@ -617,18 +615,14 @@ Cohesion: 0.27
 Nodes (7): Boolean, Int, List, Long, Set, String, PlaylistManager
 
 ### Community 108 - "PlaylistsViewModel"
-Cohesion: 0.11
-Nodes (19): Activity, PlaylistDialogs, DuplicateName, EmptyName, Boolean, Int, List, Long (+11 more)
+Cohesion: 0.05
+Nodes (33): Activity, Boolean, Bundle, Button, EditText, ImageView, Int, List (+25 more)
 
 ### Community 109 - "LibraryViewModel"
 Cohesion: 0.23
 Nodes (7): Boolean, List, Long, String, Unit, LibraryUiState, LibraryViewModel
 
 ### Community 110 - "Clean Code Skill"
-Cohesion: 0.12
-Nodes (15): 1. Meaningful Names, 2. Functions, 3. Comments, 4. Formatting, 5. Objects and Data Structures, 6. Error Handling, 7. Unit Tests, 8. Classes (+7 more)
-
-### Community 111 - "Clean Code Skill"
 Cohesion: 0.12
 Nodes (15): 1. Meaningful Names, 2. Functions, 3. Comments, 4. Formatting, 5. Objects and Data Structures, 6. Error Handling, 7. Unit Tests, 8. Classes (+7 more)
 
@@ -641,8 +635,8 @@ Cohesion: 0.22
 Nodes (7): Track, Int, List, Long, Map, SmartPlaylistEngine, View
 
 ### Community 115 - "FolderPreferencesRepository"
-Cohesion: 0.21
-Nodes (6): FolderPreferencesRepository, List, Long, String, AuthorizedFolder, Uri
+Cohesion: 0.18
+Nodes (7): FolderPreferencesRepository, List, Long, String, List, AuthorizedFolder, Uri
 
 ### Community 116 - "install.sh"
 Cohesion: 0.49
@@ -845,23 +839,23 @@ Cohesion: 0.70
 Nodes (4): _save_screenshot(), test_part3_create_playlist_and_detail_controls(), test_part3_library_chip_and_playlists_ui(), test_part3_playback_miniplayer_and_queue_if_tracks_available()
 
 ## Knowledge Gaps
-- **1086 isolated node(s):** `PlayerStatus`, `Escopo`, `Pré-requisitos`, `Execução`, `Screenshots` (+1081 more)
+- **1072 isolated node(s):** `PlayerStatus`, `Escopo`, `Pré-requisitos`, `Execução`, `Screenshots` (+1067 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **24 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **23 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Track` connect `Track` to `.filterAndSort`, `Playlist`, `PlaylistsViewModel`, `TrackListAdapter`, `QueueTrackAdapter`, `PlaylistsViewModel`, `LibraryViewModel`, `QueueViewModel`, `.sampleTrack`, `deriveHiFi`, `LibraryActivity`, `MediaStoreTrackRepository`, `PlayerStateStore`, `PlaybackService`, `FoldersViewModel`, `TrackListAdapter`?**
-  _High betweenness centrality (0.036) - this node is a cross-community bridge._
-- **Why does `PlaylistDetailActivity` connect `TrackListAdapter` to `TrackListAdapter`, `TrackPlayStatsRepository`, `PlaylistsViewModel`, `Track`, `FolderPreferencesRepository`, `MediaStoreTrackRepository`?**
+- **Why does `Track` connect `Track` to `.filterAndSort`, `Playlist`, `PlaylistsViewModel`, `TrackListAdapter`, `QueueTrackAdapter`, `PlaylistsViewModel`, `LibraryViewModel`, `QueueViewModel`, `.sampleTrack`, `FolderPreferencesRepository`, `deriveHiFi`, `LibraryActivity`, `PlaybackService`, `PlayerStateStore`, `FoldersViewModel`?**
+  _High betweenness centrality (0.037) - this node is a cross-community bridge._
+- **Why does `PlaylistDetailActivity` connect `PlaylistsViewModel` to `PlaylistsViewModel`, `TrackListAdapter`, `TrackPlayStatsRepository`, `Track`, `FolderPreferencesRepository`, `TrackListAdapter`?**
+  _High betweenness centrality (0.018) - this node is a cross-community bridge._
+- **Why does `TrackPlayStatsRepository` connect `TrackPlayStatsRepository` to `PlaybackService`, `QueueActivity`, `PlaylistsViewModel`, `PlaylistsViewModel`?**
   _High betweenness centrality (0.017) - this node is a cross-community bridge._
-- **Why does `TrackPlayStatsRepository` connect `TrackPlayStatsRepository` to `PlaybackService`, `QueueActivity`, `PlaylistsViewModel`, `TrackListAdapter`?**
-  _High betweenness centrality (0.016) - this node is a cross-community bridge._
 - **Are the 6 inferred relationships involving `Playlist` (e.g. with `.`addTrackToPlaylist avoids duplicates and removeTrackFromPlaylist preserves order`()` and `.`createPlaylist rejects duplicate name ignoring case and whitespace`()`) actually correct?**
   _`Playlist` has 6 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `PlayerStatus`, `Escopo`, `Pré-requisitos` to the rest of the system?**
-  _1086 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _1072 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Tasks: [FEATURE NAME]` be split into smaller, more focused modules?**
   _Cohesion score 0.07407407407407407 - nodes in this community are weakly interconnected._
 - **Should `SKILL.md` be split into smaller, more focused modules?**
